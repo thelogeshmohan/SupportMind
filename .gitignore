@@ -1,0 +1,33 @@
+# dependencies
+node_modules
+
+# build outputs
+dist
+.next
+coverage
+
+# environment variables
+.env
+.env.local
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# turbo
+.turbo
+
+# IDE
+.vscode
+.idea
+
+# macOS
+.DS_Store
+
+# docker
+docker-data
+
+# misc
+*.tsbuildinfo
